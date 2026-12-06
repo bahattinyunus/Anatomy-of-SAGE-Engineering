@@ -96,3 +96,7 @@ Bu repo, statik bir doküman değil, vizyoner mühendisler için yaşayan bir ek
 **Araştırmacı & Küratör:**
 [Bahattin Yunus](https://github.com/bahattinyunus)
 *Multi-Disciplinary Systems Designer | Solopreneur | AI & Industrial Optimization*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
